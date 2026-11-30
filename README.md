@@ -101,4 +101,4 @@ Run all notebook cells. To run the scraper independently (internet access requir
 
 Ángel Luis Ayala Guzmán · Data Analytics & Business Intelligence Portfolio
 
-[Portfolio](https://angel-ayala-portfolio.my.canva.site/) · [LinkedIn](https://www.linkedin.com/in/angel-luis-ayala) · [angelluisayala21@gmail.com](mailto:angelluisayala21@gmail.com)
+🌐 [Portfolio](https://angel-ayala-portfolio.my.canva.site/) · [LinkedIn](https://www.linkedin.com/in/angel-luis-ayala) · [angelluisayala21@gmail.com](mailto:angelluisayala21@gmail.com)
