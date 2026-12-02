@@ -29,6 +29,22 @@ Los resultados identifican zonas de alta demanda y competidores con mayor volume
 
 **Nota metodológica:** para la versión de portafolio se conservaron las 197 filas coincidentes porque los horarios están redondeados y no se dispone de identificadores únicos de viaje. Se excluyeron seis registros de duración cero. La conclusión estadística del análisis original se mantiene. La independencia de los viajes no puede verificarse con estos datos.
 
+### Dashboard interactivo en Power BI
+
+Se desarrolló un dashboard interactivo para visualizar los principales resultados del análisis y facilitar la exploración de datos.
+
+- Transformación y limpieza de datos mediante Power Query.
+- Creación de ocho medidas DAX y seis indicadores KPI.
+- Análisis de competidores y zonas de mayor demanda.
+- Comparación de la duración promedio de los viajes según las condiciones meteorológicas y la hora del día.
+- Filtro dinámico por intervalo horario, tooltips e interacciones personalizadas entre visualizaciones.
+- Validación de indicadores ante diferentes contextos de filtrado.
+- Diseño visual personalizado.
+
+![Chicago Taxi Dashboard](Chicago_Taxi_Dashboard.png)
+
+[Descargar dashboard de Power BI (.pbix)](Chicago_Taxi_Dashboard.pbix)
+
 ### Archivos y ejecución
 
 - `chicago_taxi_analysis.ipynb`: notebook de análisis (en español), con resultados y gráficas.
@@ -72,6 +88,22 @@ Academic data analysis project exploring the Chicago taxi market in November 201
 The analysis identifies high-demand areas and competitors with the largest trip volumes. Trips under adverse weather conditions were longer on average along the studied route. These findings can inform coverage and travel-time planning, without establishing causality.
 
 **Methodological note:** the portfolio revision retains 197 matching rows because timestamps are rounded and unique trip identifiers are unavailable. Six zero-duration records were excluded. The original statistical conclusion remains unchanged. Trip independence cannot be verified with these data.
+
+### Interactive Power BI Dashboard
+
+An interactive dashboard was developed to visualize the main analytical findings and facilitate data exploration.
+
+- Data transformation and cleaning using Power Query.
+- Development of eight DAX measures and six KPIs.
+- Competitor and high-demand neighborhood analysis.
+- Comparison of average trip duration by weather conditions and hour of day.
+- Dynamic hourly range slicer, tooltips, and customized visual interactions.
+- KPI validation across different filter contexts.
+- Custom dashboard design.
+
+![Chicago Taxi Dashboard](Chicago_Taxi_Dashboard.png)
+
+[Download Power BI dashboard (.pbix)](Chicago_Taxi_Dashboard.pbix)
 
 ### Files and setup
 
